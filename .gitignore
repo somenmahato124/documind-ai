@@ -1,0 +1,8 @@
+.env
+venv/
+__pycache__/
+*.pyc
+backend/session_docs.json
+backend/session_vecs.npy
+frontend/node_modules/
+frontend/dist/

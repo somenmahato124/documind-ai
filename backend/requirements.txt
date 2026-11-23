@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-dotenv
+groq
+rank-bm25
+fastembed
+numpy
+langchain-core
+langchain-groq
+pydantic
+pypdf
+python-multipart
